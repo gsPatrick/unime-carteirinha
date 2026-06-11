@@ -1,0 +1,160 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgba(5, 3, 4, 0.62);
+  backdrop-filter: blur(4px);
+  animation: fade 0.25s ease;
+}
+
+.sheet {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 14px clamp(20px, 6vw, 28px)
+    calc(22px + env(safe-area-inset-bottom));
+  background: #150f11;
+  border: 1px solid var(--stroke);
+  border-bottom: none;
+  border-radius: 26px 26px 0 0;
+  box-shadow: 0 -30px 80px -30px rgba(0, 0, 0, 0.8);
+  animation: rise 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: none;
+  }
+}
+
+.grip {
+  width: 40px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  align-self: center;
+  margin-bottom: 2px;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.appIcon {
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  box-shadow: 0 8px 22px -8px rgba(231, 20, 26, 0.7);
+}
+
+.title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+
+.subtitle {
+  font-size: 0.82rem;
+  color: var(--brand-orange);
+  font-weight: 600;
+}
+
+.text {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+.text strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.textMuted {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.textMuted strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 16px;
+  margin: 0;
+  list-style: none;
+  counter-reset: passo;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius-sm);
+}
+
+.steps li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.steps li::before {
+  counter-increment: passo;
+  content: counter(passo);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, #ff5a2c, #e7141a);
+  border-radius: 50%;
+}
+
+.steps strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.inlineIcon {
+  width: 16px;
+  height: 16px;
+  vertical-align: -3px;
+  color: var(--brand-orange);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 2px;
+}

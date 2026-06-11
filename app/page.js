@@ -6,6 +6,7 @@ import Button from "@/components/atoms/Button/Button";
 import CarteirinhaForm from "@/components/organisms/CarteirinhaForm/CarteirinhaForm";
 import CarteirinhaCard from "@/components/organisms/CarteirinhaCard/CarteirinhaCard";
 import PortalMode from "@/components/organisms/PortalMode/PortalMode";
+import PwaPrompt from "@/components/organisms/PwaPrompt/PwaPrompt";
 import {
   calcularValidade,
   gerarRA,
@@ -161,6 +162,8 @@ export default function Home() {
       {portalAberto && (
         <PortalMode carteira={cardProps} onClose={() => setPortalAberto(false)} />
       )}
+
+      <PwaPrompt />
     </>
   );
 }
