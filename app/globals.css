@@ -1,0 +1,46 @@
+:root {
+  --bg-deep: #0a0608;
+  --bg-panel: rgba(22, 16, 18, 0.72);
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-strong: rgba(255, 255, 255, 0.16);
+  --text-primary: #f6f1ef;
+  --text-muted: #a89b97;
+  --text-faint: #6f6360;
+  --brand-red: #e8261c;
+  --brand-orange: #ff7a2f;
+  --brand-gold: #f6c453;
+  --radius-lg: 28px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--bg-deep);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+::selection {
+  background: var(--brand-orange);
+  color: #1a0d06;
+}

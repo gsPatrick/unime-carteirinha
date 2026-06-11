@@ -1,0 +1,31 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  cursor: pointer;
+  user-select: none;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+  overflow: hidden;
+}
+
+.cardWrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+
+.cardWrap > * {
+  transition: none !important;
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.45) !important;
+}
+
+.cardWrap > *:hover {
+  transform: none !important;
+}
